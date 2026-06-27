@@ -13,11 +13,8 @@ Landing page moderna e responsiva para uma cafeteria, desenvolvida utilizando **
 * ☕ Apresentação da cafeteria e sua identidade visual.
 * 🍰 Exibição do cardápio com cafés, bebidas e produtos.
 * 🖼️ Galeria de imagens dos produtos e ambiente.
-* 📱 Layout responsivo para computadores, tablets e smartphones.
 * 🎨 Animações e efeitos visuais para uma navegação mais agradável.
-* 📌 Navegação entre seções da página.
 * 📍 Informações de localização e contato.
-* 🔗 Botões de ação para facilitar a comunicação com o cliente.
 
 ## 📚 Aprendizados
 
